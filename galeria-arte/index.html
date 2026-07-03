@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Arte - Exposición Principal</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    
+</head>
+<body>
+
+    <header>
+        <nav class="menu-navegacion">
+            <a href="#" class="enlace-menu">Inicio</a>
+            <a href="#" class="enlace-menu">Galería</a>
+            <a href="#" class="enlace-menu">Quiénes Somos</a>
+            <a href="#" class="enlace-menu">Contactos</a>
+        </nav>
+    </header>
+
+  <main class="contenedor-principal">
+        <h1 class="titulo-galeria">Exposición Contemporánea</h1>
+        <p class="subtitulo">Explorando el realismo y la irreverencia.</p>
+
+        <section id="obra-principal">
+            <div class="marco-cuadro">
+                <img src="img/principal.jpg" alt="Retrato de Gabriel García Márquez" class="imagen-cuadro">
+            </div>
+            <div class="info-cuadro">
+                <h2>"La irreverencia del genio"</h2>
+                <p class="autor">Homenaje a Gabriel García Márquez</p>
+                <p class="descripcion">
+                    Una pieza impactante que combina el retrato al óleo con texturas mixtas, capturando un gesto audaz, humano y alejado de la solemnidad tradicional del Nobel colombiano.
+                </p>
+            </div>
+        </section>
+
+        <section class="segunda-obra">
+            <div class="marco-cuadro">
+                <img src="img/principal.jpg" alt="Segunda representación de Gabo" class="imagen-cuadro">
+            </div>
+            <div class="info-cuadro">
+                <h2>"La soledad del poder"</h2>
+                <p class="autor">Inspirado en sus grandes historias</p>
+                <p class="descripcion">
+                    Este es el segundo cuadro exigido en la Fase 1. Comparte el mismo marco físico gracias a las clases reutilizables, demostrando el orden de nuestro diseño.
+                </p>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- INSERT_YOUR_CODE -->
+    <section class="galeria-gabo">
+        <h2 class="titulo-galeria-secundaria">Obras destacadas de Gabriel García Márquez</h2>
+        <div class="contenedor-cards">
+            <!-- Card 1 -->
+      <div class="card-obra">
+                <div class="marco-cuadro">
+                    <a href="https://www.sev.gob.mx/clasesdesdecasa/documentos/c8cf01c83fcd163f06e727cabcff90ac100-a%C3%B1os-de-soledad-Gabriel-Garc%C3%ADa-Marquez.pdf" target="_blank">
+                        <img src="img/CienAños.jpg" alt="Cien años de soledad" class="imagen-cuadro">
+                    </a> </div>
+                <div class="info-cuadro">
+                    <h3>"Cien años de soledad"</h3>
+                    <p class="autor">1967</p>
+                    <p class="descripcion">
+                        La novela más emblemática del realismo mágico. Narra la historia de la familia Buendía a lo largo de generaciones en el mítico Macondo.
+                    </p>
+                </div>
+            </div>
+            <!-- Card 2 -->
+          <div class="card-obra">
+                <div class="marco-cuadro">
+                    <a href="https://www.suneo.mx/literatura/subidas/Garcia%20Marquez%20Gabriel%20El%20Amor%20en%20los%20Tiempos%20de%20C%C3%B3lera.pdf" target="_blank">
+                        <img src="img/AmorColera.jpg" alt="El amor en los tiempos del cólera" class="imagen-cuadro">
+                    </a> </div>
+                <div class="info-cuadro">
+                    <h3>"El amor en los tiempos del cólera"</h3>
+                    <p class="autor">1985</p>
+                    <p class="descripcion">
+                        Una historia de amor perseverante, ambientada en el Caribe colombiano, que explora la espera, el paso del tiempo y la pasión.
+                    </p>
+                </div>
+            </div>
+            <!-- Card 3 -->
+           <div class="card-obra">
+                <div class="marco-cuadro">
+                    <a href="https://www.sename.cl/web/wp-content/uploads/2015/10/CRONICA-DE-UNA-MUERTE-ANUNCIADA.pdf" target="_blank">
+                        <img src="img/CronicaMuerte.jpg" alt="Crónica de una muerte anunciada" class="imagen-cuadro">
+                    </a> </div>
+                <div class="info-cuadro">
+                    <h3>"Crónica de una muerte anunciada"</h3>
+                    <p class="autor">1981</p>
+                    <p class="descripcion">
+                        Crónica periodística y novela a la vez, retrata la reconstruction de un crimen anunciado por todo un pueblo.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+<!-- ==========================================================================
+       FASE 3: Creación de Contenido - Limpia y Corregida
+       ========================================================================== -->
+    
+  <h2 style="text-align: center; font-family: 'Playfair Display', serif; margin-top: 60px; margin-bottom: 20px; color: #333;">
+            Un Viaje al Universo de Macondo
+        </h2>
+
+        <div style="display: flex; justify-content: center; margin-bottom: 40px;">
+            <video controls width="640" height="360" style="border-radius: 8px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); background-color: #000;">
+<source src="https://www.w3schools.com/html/movie.mp4" type="video/mp4">                Tu navegador no soporta la reproducción de videos.
+            </video>
+        </div>
+
+       <h2 style="text-align: center; font-family: 'Playfair Display', serif; margin-top: 60px; margin-bottom: 20px; color: #333;">
+            Galería Deslizante: Universo Literario
+        </h2>
+
+        <div class="contenedor-carrusel" style="position: relative; width: 320px; margin: 0 auto 40px auto; display: flex; align-items: center; justify-content: center;">
+            
+            <button type="button" onclick="cambiarSlide(-1)" style="position: absolute; left: -60px; background: #1a1a1a; color: #ffffff; border: none; padding: 12px 16px; font-weight: bold; cursor: pointer; border-radius: 4px; z-index: 10;">&#10094;</button>
+            
+            <div class="ventana-carrusel" style="width: 320px; overflow: hidden; display: block;">
+                <div class="tira-imagenes" id="tira-imagenes" style="display: flex; transition: transform 0.5s ease-in-out; width: 960px;">
+                    
+                    <div class="item-carrusel" style="width: 320px; flex-shrink: 0; box-sizing: border-box; display: flex; justify-content: center;">
+                        <div class="marco-cuadro" style="margin-bottom: 0; width: 280px; background-color: #000000; padding: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.3);">
+                            <img src="img/CienAños.jpg" alt="Cien años de soledad" style="height: 380px; width: 250px; object-fit: cover; display: block; margin: 0 auto; border-radius: 4px;">
+                        </div>
+                    </div>
+                    
+                    <div class="item-carrusel" style="width: 320px; flex-shrink: 0; box-sizing: border-box; display: flex; justify-content: center;">
+                        <div class="marco-cuadro" style="margin-bottom: 0; width: 280px; background-color: #000000; padding: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.3);">
+                            <img src="img/AmorColera.jpg" alt="El amor en los tiempos del cólera" style="height: 380px; width: 250px; object-fit: cover; display: block; margin: 0 auto; border-radius: 4px;">
+                        </div>
+                    </div>
+                    
+                    <div class="item-carrusel" style="width: 320px; flex-shrink: 0; box-sizing: border-box; display: flex; justify-content: center;">
+                        <div class="marco-cuadro" style="margin-bottom: 0; width: 280px; background-color: #000000; padding: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.3);">
+                            <img src="img/CronicaMuerte.jpg" alt="Crónica de una muerte anunciada" style="height: 380px; width: 250px; object-fit: cover; display: block; margin: 0 auto; border-radius: 4px;">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <button type="button" onclick="cambiarSlide(1)" style="position: absolute; right: -60px; background: #1a1a1a; color: #ffffff; border: none; padding: 12px 16px; font-weight: bold; cursor: pointer; border-radius: 4px; z-index: 10;">&#10095;</button>
+        </div>
+
+    <!-- AQUÍ ESTÁN LOS 3 BOTONES MODERNOS CENTRADOS -->
+   <div class="botones-acciones" style="display: flex; justify-content: center; align-items: center; gap: 20px; margin: 40px 0; width: 100%;">
+        
+        <a href="https://www.fundaciongabo.org/es" target="_blank" style="text-decoration: none;">
+            <button type="button" style="padding: 14px 32px; font-size: 14px; font-weight: bold; font-family: 'Segoe UI', sans-serif; cursor: pointer; background-color: #1a1a1a; color: #ffffff; border: none; border-radius: 4px; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+                Enviar
+            </button>
+        </a>
+
+        <button type="button" onclick="mostrarModalGuardar()" style="padding: 14px 32px; font-size: 14px; font-weight: bold; font-family: 'Segoe UI', sans-serif; cursor: pointer; background-color: #cca43b; color: #ffffff; border: none; border-radius: 4px; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+            Guardar
+        </button>
+
+        <button type="button" onclick="mostrarModalOtro()" style="padding: 14px 32px; font-size: 14px; font-weight: bold; font-family: 'Segoe UI', sans-serif; cursor: pointer; background-color: #ffffff; color: #1a1a1a; border: 2px solid #1a1a1a; border-radius: 4px; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+            Otro botón
+        </button>
+    </div>
+
+   <div id="modal-confirmacion" class="capa-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0,0,0,0.7); justify-content: center; align-items: center; z-index: 3000;" onclick="cerrarModalGuardar(event)">
+        <div class="contenido-modal" style="background: #ffffff; padding: 40px 50px; border-radius: 4px; box-shadow: 0 15px 40px rgba(0,0,0,0.4); text-align: center; border-top: 6px solid #cca43b; max-width: 450px; width: 90%;" onclick="event.stopPropagation()">
+            <p class="texto-modal" style="font-size: 1.3rem; color: #1a1a1a; margin-bottom: 25px; font-weight: 600;">Su imagen ha sido guardada</p>
+            <button type="button" class="btn-cerrar-modal" style="padding: 10px 24px; font-size: 0.9rem; font-weight: 600; background-color: #1a1a1a; color: #ffffff; border: none; border-radius: 2px; cursor: pointer; text-transform: uppercase;" onclick="cerrarModalGuardar(event)">Cerrar</button>
+        </div>
+    </div>
+
+    <div id="modal-otro" class="capa-modal" style="display: none; position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background: rgba(0,0,0,0.7); justify-content: center; align-items: center; z-index: 3000;" onclick="cerrarModalOtro(event)">
+        <div class="contenido-modal" style="background: #ffffff; padding: 40px 50px; border-radius: 4px; box-shadow: 0 15px 40px rgba(0,0,0,0.4); text-align: center; border-top: 6px solid #cca43b; max-width: 450px; width: 90%;" onclick="event.stopPropagation()">
+            <p class="texto-modal" style="font-size: 1.3rem; color: #1a1a1a; margin-bottom: 25px; font-weight: 600;">¡Has activado la acción del tercer botón!</p>
+            <button type="button" class="btn-cerrar-modal" style="padding: 10px 24px; font-size: 0.9rem; font-weight: 600; background-color: #1a1a1a; color: #ffffff; border: none; border-radius: 2px; cursor: pointer; text-transform: uppercase;" onclick="cerrarModalOtro(event)">Entendido</button>
+        </div>
+    </div>
+
+    <script>
+        function mostrarModalGuardar() {
+            document.getElementById('modal-confirmacion').style.display = 'flex';
+        }
+        function cerrarModalGuardar(e) {
+            document.getElementById('modal-confirmacion').style.display = 'none';
+        }
+        function mostrarModalOtro() {
+            document.getElementById('modal-otro').style.display = 'flex';
+        }
+        function cerrarModalOtro(e) {
+            document.getElementById('modal-otro').style.display = 'none';
+        }
+    </script>
+    
+<script>
+        let indiceActual = 0;
+        const totalSlides = 3;
+
+        function cambiarSlide(direccion) {
+            indiceActual += direccion;
+
+            // Bucle infinito: si pasa del final regresa al inicio, y viceversa
+            if (indiceActual >= totalSlides) {
+                indiceActual = 0;
+            }
+            if (indiceActual < 0) {
+                indiceActual = totalSlides - 1;
+            }
+
+            // CORRECCIÓN: Multiplica el índice por el ancho exacto del contenedor (320px)
+            const desplazamientoPixeles = -indiceActual * 320;
+            document.getElementById('tira-imagenes').style.transform = `translateX(${desplazamientoPixeles}px)`;
+        }
+    </script>
+     <footer>
+<footer style="background-color: #1a1a1a; color: #888888; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 40px 20px; margin-top: 60px; font-size: 13px; line-height: 1.6; border-top: 4px solid #cca43b;">
+        
+        <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px; text-align: left;">
+            
+            <div style="flex: 1; min-width: 220px;">
+                <h4 style="color: #ffffff; font-family: 'Playfair Display', serif; font-size: 16px; margin-top: 0; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px;">
+                    Información de la Web
+                </h4>
+                <p style="margin: 0; color: #aaaaaa;">
+                    Exposición digital dedicada a preservar y difundir el realismo mágico y el legado literario de Gabriel García Márquez a través del arte contemporáneo.
+                </p>
+            </div>
+
+            <div style="flex: 1; min-width: 220px;">
+                <h4 style="color: #ffffff; font-family: 'Playfair Display', serif; font-size: 16px; margin-top: 0; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px;">
+                    Políticas de Publicación
+                </h4>
+                <p style="margin: 0; color: #aaaaaa;">
+                    Todo el contenido visual y crítico expuesto en esta galería pasa por un proceso de curaduría académica estricta para garantizar la fidelidad del universo de Macondo.
+                </p>
+            </div>
+
+            <div style="flex: 1; min-width: 220px;">
+                <h4 style="color: #ffffff; font-family: 'Playfair Display', serif; font-size: 16px; margin-top: 0; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px;">
+                    Derechos de Autor
+                </h4>
+                <p style="margin: 0; color: #aaaaaa;">
+                    © 2026 Galería de Arte Digital. Las obras y textos pertenecen a sus respectivos creadores. Prohibida su reproducción total o parcial sin autorización previa.
+                </p>
+            </div>
+
+            <div style="flex: 1; min-width: 220px;">
+                <h4 style="color: #ffffff; font-family: 'Playfair Display', serif; font-size: 16px; margin-top: 0; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px;">
+                    Redes Sociales
+                </h4>
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                    <a href="https://www.instagram.com" target="_blank" style="color: #cca43b; text-decoration: none; font-weight: 600; transition: color 0.2s;" onmouseover="this.style.color='#ffffff'" onmouseout="this.style.color='#cca43b'">■ Instagram / @GaleriaGabo</a>
+                    <a href="https://www.facebook.com" target="_blank" style="color: #cca43b; text-decoration: none; font-weight: 600; transition: color 0.2s;" onmouseover="this.style.color='#ffffff'" onmouseout="this.style.color='#cca43b'">■ Facebook / CulturaMacondo</a>
+                    <a href="https://www.x.com" target="_blank" style="color: #cca43b; text-decoration: none; font-weight: 600; transition: color 0.2s;" onmouseover="this.style.color='#ffffff'" onmouseout="this.style.color='#cca43b'">■ X / @ArteGaboDigital</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #2a2a2a; color: #666666; font-size: 11px;">
+            Proyecto Académico de CSS y Diseño Web Tipo Museo. Todos los derechos reservados.
+        </div>
+    </footer>
+    </footer>
+</body>
+</html>
+

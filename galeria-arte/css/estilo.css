@@ -1,0 +1,438 @@
+/* ==========================================
+   1. Estilos Generales y Base
+   ========================================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f1ea; /* Fondo crema tipo museo */
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* ==========================================
+   2. Menú de Navegación (Uso de Clases)
+   ========================================== */
+.menu-navegacion {
+    background-color: #1a1a1a; /* Fondo oscuro elegante */
+    padding: 15px;
+    text-align: center;
+}
+
+.enlace-menu {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+/* Efecto Hover para interactividad */
+.enlace-menu:hover {
+    color: #cca43b; /* Dorado artístico al pasar el cursor */
+}
+
+/* ==========================================
+   3. Contenedor y Textos (Uso de Clases)
+   ========================================== */
+.contenedor-principal {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.titulo-galeria {
+    font-size: 32px;
+    color: #1a1a1a;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    font-style: italic;
+    color: #666666;
+    margin-bottom: 30px;
+}
+
+/* ==========================================
+   4. Obra Destacada (Uso de ID y Clases)
+   ========================================== */
+/* El ID identifica de forma única la sección de la obra maestra */
+#obra-principal {
+    background-color: #121212; /* Aquí pintamos la sala oscura */
+    border: 1px solid #2a2a2a;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+/* Esto es para que las letras dentro de la sala oscura se vuelvan blancas y se puedan leer */
+#obra-principal h2 {
+    color: #ffffff !important;
+}
+#obra-principal .descripcion {
+    color: #cccccc !important;
+}
+.segunda-obra {
+    background-color: #ffffff; /* Sala normal clara */
+    border: 1px solid #e0dcd3;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+/* Cuando el mouse pase sobre el marco, se pondrá dorado */
+.marco-cuadro {
+    background-color: #000000;
+    padding: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    margin-bottom: 20px;
+    border: 3px solid transparent; /* Dejamos un borde invisible listo para activarse */
+    transition: border-color 0.3s ease; /* Hace que el cambio de color sea suave */
+}
+
+.marco-cuadro:hover {
+    border-color: #cca43b; /* ¡Aquí se activa el dorado brillante! */
+}
+.marco-cuadro {
+    background-color: #000000;
+    padding: 15px; /* Simula el marco físico del cuadro */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    margin-bottom: 20px;
+}
+
+.imagen-cuadro {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    max-height: 500px; /* Evita que se desborde en pantallas grandes */
+}
+
+.info-cuadro h2 {
+    color: #1a1a1a;
+    margin: 10px 0;
+}
+
+.autor {
+    color: #cca43b;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.descripcion {
+    line-height: 1.6;
+    color: #555555;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   5. Pie de Página
+   ========================================== */
+footer {
+    background-color: #1a1a1a;
+    color: #888888;
+    text-align: center;
+    padding: 15px;
+    margin-top: 5px;
+    font-size: 12px;
+}
+
+\/\*\*/ INSERT_YOUR_CODE */
+.galeria-gabo {
+    margin: 40px auto;
+    max-width: 1200px;
+    padding: 0 24px;
+}
+
+.titulo-galeria-secundaria {
+    color: #333;
+    text-align: left;
+    font-size: 2rem;
+    margin-bottom: 22px;
+}
+
+.contenedor-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px;
+    justify-content: center;
+}
+
+.card-obra {
+    background: #fdf6e3;
+    border-radius: 18px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.11), 0 1.5px 4px rgba(0,0,0,0.07);
+    width: 340px;
+    max-width: 90vw;
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: box-shadow 0.26s, transform 0.24s;
+}
+
+.card-obra:hover {
+    box-shadow: 0 14px 34px rgba(204,164,59,0.14), 0 1.5px 8px rgba(0,0,0,0.10);
+    transform: translateY(-5px) scale(1.03);
+}
+
+.card-obra .marco-cuadro {
+    padding: 10px;
+    margin-bottom: 0;
+    background-color: #ece5cf;
+    width: 100%;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+    box-sizing: border-box;
+}
+
+.card-obra .imagen-cuadro {
+    border-radius: 10px;
+    object-fit: cover;
+    height: 220px;
+    width: 100%;
+    box-shadow: 0 2.5px 10px rgba(226,193,75,0.09);
+}
+
+.card-obra .info-cuadro {
+    padding: 20px 20px 10px 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.card-obra h3 {
+    font-size: 1.25rem;
+    color: #1a1a1a;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.card-obra .autor {
+    font-size: 1rem;
+    margin: 2px 0 10px 0;
+}
+
+.card-obra .descripcion {
+    font-size: 0.97rem;
+    color: #444;
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .contenedor-cards {
+        gap: 24px;
+    }
+    .card-obra {
+        width: 95vw;
+        max-width: 470px;
+    }
+    .galeria-gabo {
+        padding: 0 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    .titulo-galeria-secundaria {
+        font-size: 1.25rem;
+        text-align: center;
+    }
+    .contenedor-cards {
+        flex-direction: column;
+        gap: 18px;
+        align-items: center;
+    }
+    .card-obra {
+        width: 100%;
+        min-width: 0;
+        max-width: 375px;
+    }
+    .card-obra .marco-cuadro {
+        padding: 7px;
+    }
+    .card-obra .imagen-cuadro {
+        height: 160px;
+    }
+    .card-obra .info-cuadro {
+        padding: 14px 10px 8px 10px;
+    }
+    /* ==========================================================================
+   ESTILOS DE LA FASE 2: SISTEMA DE CARDS
+   ========================================================================== */
+
+/* El título de la sección de abajo */
+.titulo-galeria-secundaria {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #333333;
+    margin-top: 60px;
+    margin-bottom: 30px;
+    font-family: 'Playfair Display', serif;
+}
+
+/* El contenedor que agrupa las 3 tarjetas y las ordena en fila */
+.contenedor-cards {
+    display: table; /* Estructura segura compatible para ordenarlos */
+    width: 100%;
+    border-spacing: 20px; /* Deja espacio elegante entre las tarjetas */
+    margin-bottom: 50px;
+}
+
+/* Cada tarjeta individual */
+.card-obra {
+    display: table-cell; /* Hace que se pongan una al lado de la otra automáticamente */
+    width: 33.33%;
+    background-color: #ffffff;
+    border: 1px solid #e2dacb;
+    border-radius: 8px;
+    padding: 20px;
+    vertical-align: top; /* Alinea los textos arriba uniformes */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Ajustamos el tamaño de las imágenes dentro de las tarjetas para que no se desborden */
+.card-obra .imagen-cuadro {
+    width: 100%;
+    height: 250px; /* Les damos la misma altura exacta a las tres cubiertas */
+    object-fit: cover; /* Recorta la foto perfectamente para que no se vea estirada */
+    border-radius: 4px;
+}
+
+/* Estilos para los textos internos de cada tarjeta */
+.card-obra h3 {
+    font-size: 1.2rem;
+    color: #1a1a1a;
+    margin: 15px 0 5px 0;
+}
+
+.card-obra .autor {
+    color: #cca43b; /* El año de la obra resaltado en dorado */
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.card-obra .descripcion {
+    font-size: 0.9rem;
+    color: #666666;
+    line-height: 1.4;
+}
+/* ==========================================================================
+   ESTILOS PREMIUM FASE 3: DISEÑO DE BOTONES Y MODALES
+   ========================================================================== */
+
+/* Contenedor que centra los 3 botones perfectamente */
+.botones-acciones {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 20px; 
+    margin: 40px 0;
+}
+
+/* Estilo Base de Botones Tipo Galería */
+.btn-museo {
+    padding: 14px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: 'Playfair Display', serif;
+    cursor: pointer;
+    border-radius: 4px; /* Bordes rectos minimalistas elegantes */
+    border: none;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Botón Enviar (Fondo Oscuro) */
+.btn-enviar {
+    background-color: #1a1a1a;
+    color: #ffffff !important;
+}
+.btn-enviar:hover {
+    background-color: #cca43b; /* Cambia al dorado de tu web */
+    transform: translateY(-2px);
+}
+
+/* Botón Guardar (Dorado Corporativo) */
+.btn-guardar {
+    background-color: #cca43b;
+    color: #ffffff;
+}
+.btn-guardar:hover {
+    background-color: #b08b2e;
+    transform: translateY(-2px);
+}
+
+/* Botón Otro (Estilo Minimalista) */
+.btn-otro {
+    background-color: #ffffff;
+    color: #1a1a1a;
+    border: 2px solid #1a1a1a;
+}
+.btn-otro:hover {
+    background-color: #f5f5f5;
+    transform: translateY(-2px);
+}
+
+/* --- DISEÑO DE LAS VENTANAS EMERGENTES (MODALES) --- */
+.capa-modal {
+    position: fixed;
+    top: 0; 
+    left: 0; 
+    width: 100vw; 
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.7); /* Fondo oscuro semitransparente */
+    justify-content: center; 
+    align-items: center;
+    z-index: 3000;
+}
+
+.contenido-modal {
+    background: #ffffff;
+    padding: 40px 50px;
+    border-radius: 4px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    border-top: 6px solid #cca43b; /* Remate dorado superior */
+    max-width: 450px;
+    width: 90%;
+}
+
+.texto-modal {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.btn-cerrar-modal {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.2s;
+}
+
+.btn-cerrar-modal:hover {
+    background-color: #cca43b;
+}
+}
